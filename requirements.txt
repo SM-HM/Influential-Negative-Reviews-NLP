@@ -1,0 +1,15 @@
+
+numpy
+pandas
+torch
+transformers[torch]
+datasets
+scikit-learn
+matplotlib
+seaborn
+scipy
+shap
+safetensors
+ipython
+streamlit
+plotly
